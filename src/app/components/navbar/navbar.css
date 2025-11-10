@@ -1,0 +1,115 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 0 15px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.navbar .logo img {
+  margin-top: 10px;
+  height: 45px;
+  width: auto;
+  margin-bottom: 25px;
+  object-fit: contain;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+  padding: 0;
+  margin: 0;
+  direction: rtl; 
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  color: #0958a3;
+}
+
+.menu-icon {
+  display: none;
+  cursor: pointer;
+  z-index: 200;
+}
+
+.material-icons {
+  font-size: 40px;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .menu-icon {
+    display: flex;
+    position: fixed;
+    top: 25px;
+    right: 85px;
+  }
+
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 20px;
+  }
+
+  .navbar .logo {
+    margin: 0;
+  }
+
+  .navbar .logo img {
+    margin: 0;
+    height: 40px;
+    margin-bottom: 0;
+    margin-left: 20px;
+  }
+
+  .navbar ul {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 70%;
+    height: 100vh;
+    background-color: #fff;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 25px;
+    transition: right 0.4s ease;
+    box-shadow: -2px 0 10px rgba(0, 0, 0, 0.1);
+    padding-top: 80px;
+    direction: rtl;
+  }
+
+  .navbar ul.active {
+    right: 0;
+  }
+
+  .navbar ul li a {
+    font-size: 18px;
+    padding: 10px 0;
+  }
+
+  .navbar ul li {
+    text-align: right;
+    width: 100%;
+    padding-right: 20px;
+    margin-right: 50px;
+  }
+}
+

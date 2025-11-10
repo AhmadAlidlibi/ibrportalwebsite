@@ -1,0 +1,22 @@
+<nav class="navbar">
+  <div class="logo">
+    <img src="assets/IBRLogo.png" alt="IBR Logo" />
+  </div>
+
+  <div class="menu-icon" (click)="toggleMenu()">
+    <span class="material-icons">
+      {{ menuOpen ? 'close' : 'menu' }}
+    </span>
+  </div>
+
+  <ul [class.active]="menuOpen" dir="rtl">
+    <li><a href="#home" (click)="closeMenu()">الصفحة الرئيسية</a></li>
+    <li><a href="#about" (click)="closeMenu()">من نحن</a></li>
+    <li>
+      <a href="#systems" (click)="closeMenu()">أنظمة <b>IBR</b></a>
+    </li>
+    <li><a href="#contact-us" (click)="closeMenu()">اتصل بنا</a></li>
+    <li><a href="#profits" (click)="closeMenu()">الأرباح السنوية</a></li>
+    <li><a href="#support" (click)="closeMenu()">الدعم الفني</a></li>
+  </ul>
+</nav>
